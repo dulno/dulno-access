@@ -57,7 +57,7 @@ dependencies {
 
   implementation("com.google.api-client:google-api-client:2.9.2")
 
-  implementation("com.nimbusds:nimbus-jose-jwt:10.10")
+  implementation("com.nimbusds:nimbus-jose-jwt:10.11")
 }
 
 tasks.test {
