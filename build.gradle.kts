@@ -55,7 +55,7 @@ dependencies {
 
   compileOnly("com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1")
 
-  implementation("com.google.api-client:google-api-client:2.9.2")
+  implementation("com.google.api-client:google-api-client:2.9.3")
 
   implementation("com.nimbusds:nimbus-jose-jwt:10.10")
 }
