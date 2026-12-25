@@ -40,7 +40,7 @@ dependencies {
 
   compileOnly("com.datastax.oss:java-driver-core:4.17.0")
 
-  compileOnly("org.json:json:20260814")
+  compileOnly("org.json:json:20261213")
   compileOnly("commons-io:commons-io:2.22.0")
 
   compileOnly("org.springframework.boot:spring-boot-starter-web:4.2.0")
